@@ -15,3 +15,5 @@ Enhancements:
 - allow players to choose names of both cats
 - when a player wins, when game exits, print a friendly message like
 "Sprocket won!  Othello has been brought back to life for a future rematch."
+- add music while the game plays (ex: El Senor Don Gato was a cat)  https://www.youtube.com/watch?v=KKlgXsF1vTk
+- add sound effects for missle launch and impact.  Add cat sounds when players score.
