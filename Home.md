@@ -4,11 +4,11 @@ Here is what I have found while playing GSCats.  I hope to learn enough to under
 
 - Initial boot has horizontal lines across the screen which make text hard to read.
   Adding the following STARTUP program fixes it, but not sure why:
-10 C0=12*4096+2*16+9
-20 X=PEEK(C0)
-30 Y=X-INT(X/64)*64
-40 POKE C0,128+64+Y
-50 ?CHR$(4)”-GSCATS”
+`10 C0=12*4096+2*16+9`
+`20 X=PEEK(C0)`
+`30 Y=X-INT(X/64)*64`
+`40 POKE C0,128+64+Y`
+`50 ?CHR$(4)”-GSCATS”`
 
 - Running GS self test and interrupting it with a reboot fixes the above issue.
 - The volume name must be GSAPP in order for the game to run
